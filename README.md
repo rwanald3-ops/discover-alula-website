@@ -49,3 +49,6 @@ Visit Discover AlUla Website
 Project Documentation
 
 The complete project presentation PDF is included in this repository. It contains the project overview, website screenshots, and code screenshots.
+
+## Live Website
+[Visit Discover AlUla Website](https://dainty-blancmange-5445e3.netlify.app/)
